@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/construction-iso-19650-mcp.html)
 
 # Construction Iso 19650 MCP
 
@@ -76,9 +75,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
 <!-- mcp-name: io.github.CSOAI-ORG/construction-iso-19650-mcp -->
-
-
-
 
 ## Configuration
 
